@@ -1,0 +1,156 @@
+INFO - 2021-12-08 11:07:14,392 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:14,392 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:14,393 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:14,393 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-08 11:07:14,393 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-08 11:07:14,393 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-08 11:07:14,395 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-08 11:07:15,924 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-08 11:07:15,925 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-08 11:07:16,200 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-08 11:10:38,205 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-08 11:10:38,206 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-08 11:11:28,859 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:11:28,859 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:11:28,859 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-08 11:11:28,860 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-08 11:11:28,860 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-08 11:11:28,860 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-08 11:11:28,860 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:07:26,421 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:08:22,378 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:08:52,054 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:09:24,195 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:09:55,742 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:55,742 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:55,742 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:55,758 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:09:55,758 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:09:55,758 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:09:55,758 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:09:57,242 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:09:57,273 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:10:35,013 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:10:36,466 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:36,466 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:36,466 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:10:36,481 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:10:36,481 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:10:36,481 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:10:36,481 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:10:36,513 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:11:18,987 - django.utils.autoreload - D:\blytics-testing\blytics-testing\blytics\blytics\urls.py changed, reloading.
+INFO - 2021-12-19 18:11:20,705 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:20,705 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:20,705 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:20,721 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:11:20,721 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:11:20,721 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:11:20,721 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:11:20,752 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:11:34,486 - django.utils.autoreload - D:\blytics-testing\blytics-testing\blytics\blytics\urls.py changed, reloading.
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:11:36,173 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:11:36,204 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:12:10,186 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:12:11,770 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:12:11,817 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:13:47,161 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:13:48,649 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:13:48,687 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:15:47,585 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:15:49,054 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:15:49,101 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:17:31,130 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:17:33,035 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:33,035 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:33,035 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:17:33,035 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:17:33,043 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:17:33,043 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:17:33,043 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:17:33,083 - django.utils.autoreload - Watching for file changes with StatReloader
+INFO - 2021-12-19 18:26:43,809 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:43,809 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:43,809 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:43,809 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:26:43,809 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:26:43,824 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:26:43,824 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Adding job tentatively -- it will be properly scheduled when the scheduler starts
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Added job "account_reactivate_notification" to job store "default"
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Added job "password_change_notification" to job store "default"
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Added job "account_maturity_notification" to job store "default"
+INFO - 2021-12-19 18:26:51,136 - apscheduler.scheduler - Scheduler started
+INFO - 2021-12-19 18:26:51,215 - django.utils.autoreload - Watching for file changes with StatReloader
